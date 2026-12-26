@@ -2,6 +2,8 @@
 .env
 .github_token
 *.token
+app_source.html
+build_encrypted.js
 
 # Ảnh chụp màn hình tạm
 Vi_tri_github.png
